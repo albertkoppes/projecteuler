@@ -12,7 +12,7 @@ public class SummationOfPrimes
         long currentNumber = 2;
         while (currentNumber < number)
         {
-            if (SimpelProblems.isPrime(currentNumber))
+            if (Utils.isPrime(currentNumber))
             {
                 sum += currentNumber;
             }

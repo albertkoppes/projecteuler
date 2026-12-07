@@ -67,25 +67,13 @@ public class SimpelProblems
         return largestPrimeFactor;
     }
 
-    protected static boolean isPrime(long number)
-    {
-        for (long i = 2; i < number/2 + 1; i++)
-        {
-            if (number%i == 0)
-            {
-                return false;
-            }
-        }
-        return true;
-    }
-
     private static int solutionFromWeb(long number)
     {
         BigInteger big = new BigInteger("" + number);
         int max = 0;
         for (int i = 100; i < 9999999; i++)
         {
-            if ((new BigInteger(i * i + "").compareTo(big) < 0) && isPrime(i))
+            if ((new BigInteger(i * i + "").compareTo(big) < 0) && Utils.isPrime(i))
             {
                 if (big.mod(new BigInteger(i + "")).compareTo(BigInteger.ZERO) == 0)
                 {
@@ -104,7 +92,7 @@ public class SimpelProblems
         int currentNumber = 1;
         while (counter <= n)
         {
-            if (isPrime(++currentNumber))
+            if (Utils.isPrime(++currentNumber))
             {
                 counter++;
             }

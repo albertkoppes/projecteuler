@@ -1,8 +1,6 @@
 package projecteuler;
 
-import static org.junit.jupiter.api.Assertions.*;
-
-import static projecteuler.SimpelProblems.isPrime;
+import static projecteuler.Utils.isPrime;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
