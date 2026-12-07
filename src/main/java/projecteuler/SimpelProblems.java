@@ -20,7 +20,7 @@ public class SimpelProblems
         int sum = 0;
         int fibo1 = 1;
         int fibo2 = 2;
-        int temp = 0;
+        int temp;
         while (fibo1 < upperLimit)
         {
             if (fibo1%2 == 0)
